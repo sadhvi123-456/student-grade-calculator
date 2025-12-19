@@ -1,0 +1,55 @@
+Student Grade Calculator:
+
+A comprehensive grade calculator that processes multiple students' marks, calculates grades with personalized comments, and provides class statistics.
+
+Features:
+
+Processes multiple students
+Calculates grades based on custom grading system
+Provides personalized comments for each student
+Calculates class statistics (average, highest, lowest)
+Formatted table output with color coding
+Input validation for all user inputs
+Error handling for edge cases
+Search functionality for specific students
+Save results to file option
+
+test_students:
+
+Contains sample input for your program
+Simulates user typing input automatically
+
+it contains:
+
+Number of students:
+For each student:
+Name:
+Marks for Subject 1
+Marks for Subject 2
+Marks for Subject 3
+
+Example content:
+
+Number of students:3
+Name: John Smith
+Marks for Subject 1:85
+Marks for Subject 2:92
+Marks for Subject 3:88
+Name: Sarah Johnson
+Marks for Subject 1:78
+Marks for Subject 2:81
+Marks for Subject 3:85
+Name: Alex Brown
+Marks for Subject 1:90
+Marks for Subject 2:95
+Marks for Subject 3:93
+
+To Run:
+Folder is on OneDrive Desktop:
+
+cd %USERPROFILE%
+cd OneDrive
+cd Desktop
+cd week2project
+python "studentgradecalculator".py
+

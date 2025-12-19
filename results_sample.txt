@@ -1,0 +1,47 @@
+Student Grade Calculator:
+
+A comprehensive grade calculator that processes multiple students' marks, calculates grades with personalized comments, and provides class statistics.
+
+results_sample.txt Content:
+
+# Student Grade Calculator - Sample Results
+
+========================================
+      STUDENT GRADE CALCULATOR
+========================================
+
+Number of students: 3
+
+=== STUDENT 1 ===
+Name: John Smith
+Marks: 85, 92, 88
+Average: 88.33
+Grade: B
+Comment: Very Good! You are doing well.
+
+=== STUDENT 2 ===
+Name: Sarah Johnson
+Marks: 78, 81, 85
+Average: 81.33
+Grade: B
+Comment: Very Good! You are doing well.
+
+=== STUDENT 3 ===
+Name: Alex Brown
+Marks: 90, 95, 93
+Average: 92.67
+Grade: A
+Comment: Excellent! Keep up the great work!
+
+----------------------------------------
+Class Statistics
+----------------------------------------
+Total Students: 3
+Class Average: 87.44
+Highest Average: 92.67 (Alex Brown)
+Lowest Average: 81.33 (Sarah Johnson)
+
+Thank you for using the Grade Calculator!
+
+
+
